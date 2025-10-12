@@ -1,0 +1,53 @@
+.main{
+    padding:20px;
+    background-image: url("https://images.unsplash.com/photo-1625985353040-95ccf0790345?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+    height:100vh;
+}
+.mainheading{
+            color:"blue";
+            font-size:50px;
+            border-style: solid;
+            border-color: black;
+            border-width: 2px;
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight:bold;
+            font-family:'Times New Roman', Times, serif;
+            color:rgb(243, 147, 21);
+            border-style: groove;
+            border-color: rgb(253, 213, 9);
+            border-width:20px;
+            margin-top:10px;
+            padding: 10px;;
+        }
+.addbutton{
+
+    border-style: outset;
+    
+}
+.sample{
+    color:red;
+    font-size:20px;
+}
+
+.itemcontainer{
+    border-radius: 10px;
+    border-width: 2px;
+    border-style: solid;
+    border-color: rgb(250, 165, 17);
+    background-image: linear-gradient(to right,red, rgb(222, 168, 30) , yellow,rgb(21, 218, 21),rgb(92, 92, 246),rgb(245, 108, 252));
+    padding:15px;
+    margin:5px;
+    width: 80vw;
+    box-shadow:5px, 5px;
+}
+
+.linethrough{
+    text-decoration: line-through;
+    text-transform:capitalize;
+}
+
+.labeleltext{
+    color:white;
+    font-size: 30px;
+    font-weight:bold;
+}
